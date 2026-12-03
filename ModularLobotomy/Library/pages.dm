@@ -43,9 +43,9 @@
 	. += span_notice("This page costs [cost] sanity to use.")
 
 /obj/item/abnoattack/attack_self(mob/living/carbon/human/user)
-	if(user.sanityhealth < 10)
+	if(user.sanityhealth < cost + 10)
 		to_chat(user, span_warning("You do not have enough sanity to use this page!"))
-		return
+		return FALSE
 	user.say(pick(activation_lines))
 	user.adjustSanityLoss(cost)
 
@@ -58,88 +58,86 @@
 
 /obj/item/abnoattack/matchflame/attack_self(mob/living/carbon/human/user)
 	..()
-	var/dir_to_target = get_cardinal_dir(user)
+	var/dir_to_target = user.dir
+	if(dir_to_target == NORTHWEST || dir_to_target == NORTHEAST)
+		dir_to_target = 1
+	if(dir_to_target == SOUTHWEST || dir_to_target == SOUTHEAST)
+		dir_to_target = 2
 	var/turf/source_turf = get_turf(user)
 	var/turf/area_of_effect = list()
 	var/turf/middle_line = list()
-	var/slash_width = 2
+	var/slash_width = 3
 	var/slash_length = 5
-	switch(dir_to_target)
-		if(EAST)
-			middle_line = getline(get_step(user, EAST), get_ranged_target_turf(source_turf, EAST, slash_length))
-			for(var/turf/T in middle_line)
-				if(T.density)
+	if(dir_to_target == 4)
+		middle_line = getline(get_step(user, EAST), get_ranged_target_turf(source_turf, EAST, slash_length))
+		for(var/turf/T in middle_line)
+			if(T.density)
+				break
+			for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
+				if (Y.density)
 					break
-				for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
-					if (Y.density)
-						break
-					if (Y in area_of_effect)
-						continue
-					area_of_effect += Y
-				for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
-					if (U.density)
-						break
-					if (U in area_of_effect)
-						continue
-					area_of_effect += U
-		if(WEST)
-			middle_line = getline(get_step(user, WEST), get_ranged_target_turf(source_turf, WEST, slash_length))
-			for(var/turf/T in middle_line)
-				if(T.density)
-					break
-				for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
-					if (Y.density)
-						break
-					if (Y in area_of_effect)
-						continue
-					area_of_effect += Y
-				for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
-					if (U.density)
-						break
-					if (U in area_of_effect)
-						continue
-					area_of_effect += U
-		if(SOUTH)
-			middle_line = getline(get_step(user, SOUTH), get_ranged_target_turf(source_turf, SOUTH, slash_length))
-			for(var/turf/T in middle_line)
-				if(T.density)
-					break
-				for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
-					if (Y.density)
-						break
-					if (Y in area_of_effect)
-						continue
-					area_of_effect += Y
-				for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
-					if (U.density)
-						break
-					if (U in area_of_effect)
-						continue
-					area_of_effect += U
-		if(NORTH)
-			middle_line = getline(get_step(user, NORTH), get_ranged_target_turf(source_turf, NORTH, slash_length))
-			for(var/turf/T in middle_line)
-				if(T.density)
-					break
-				for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
-					if (Y.density)
-						break
-					if (Y in area_of_effect)
-						continue
-					area_of_effect += Y
-				for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
-					if (U.density)
-						break
-					if (U in area_of_effect)
-						continue
-					area_of_effect += U
-		else
-			for(var/turf/T in view(1, user))
-				if (T.density)
-					break
-				if (T in area_of_effect)
+				if (Y in area_of_effect)
 					continue
-				area_of_effect |= T
+				area_of_effect += Y
+			for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
+				if (U.density)
+					break
+				if (U in area_of_effect)
+					continue
+				area_of_effect += U
+	if(dir_to_target == 8)
+		middle_line = getline(get_step(user, WEST), get_ranged_target_turf(source_turf, WEST, slash_length))
+		for(var/turf/T in middle_line)
+			if(T.density)
+				break
+			for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
+				if (Y.density)
+					break
+				if(Y in area_of_effect)
+					continue
+				area_of_effect += Y
+			for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
+				if (U.density)
+					break
+				if (U in area_of_effect)
+					continue
+				area_of_effect += U
+	if(dir_to_target == 2)
+		middle_line = getline(get_step(user, NORTH), get_ranged_target_turf(source_turf, NORTH, slash_length))
+		for(var/turf/T in middle_line)
+			if(T.density)
+				break
+			for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
+				if (Y.density)
+					break
+				if (Y in area_of_effect)
+					continue
+				area_of_effect += Y
+			for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
+				if (U.density)
+					break
+				if (U in area_of_effect)
+					continue
+				area_of_effect += U
+	if(dir_to_target == 1)
+		middle_line = getline(get_step(user, NORTH), get_ranged_target_turf(source_turf, NORTH, slash_length))
+		for(var/turf/T in middle_line)
+			if(T.density)
+				break
+			for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
+				if (Y.density)
+					break
+				if (Y in area_of_effect)
+					continue
+				area_of_effect += Y
+			for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
+				if (U.density)
+					break
+				if (U in area_of_effect)
+					continue
+				area_of_effect += U
+	else
+		return FALSE
 	if (!LAZYLEN(area_of_effect))
 		return
 	user.Paralyze(1.5 SECONDS)

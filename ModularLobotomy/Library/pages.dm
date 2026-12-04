@@ -43,11 +43,13 @@
 	. += span_notice("This page costs [cost] sanity to use.")
 
 /obj/item/abnoattack/attack_self(mob/living/carbon/human/user)
-	if(user.sanityhealth < cost + 10)
+	if(user.sanityhealth > cost + 10)
+		user.say(pick(activation_lines))
+		user.adjustSanityLoss(cost)
+	else
 		to_chat(user, span_warning("You do not have enough sanity to use this page!"))
 		return FALSE
-	user.say(pick(activation_lines))
-	user.adjustSanityLoss(cost)
+
 
 /obj/item/abnoattack/matchflame
 	name = "Fourth Match Flame"
@@ -66,8 +68,8 @@
 	var/turf/source_turf = get_turf(user)
 	var/turf/area_of_effect = list()
 	var/turf/middle_line = list()
-	var/slash_width = 3
-	var/slash_length = 5
+	var/slash_width = 4
+	var/slash_length = 4
 	if(dir_to_target == 4)
 		middle_line = getline(get_step(user, EAST), get_ranged_target_turf(source_turf, EAST, slash_length))
 		for(var/turf/T in middle_line)
@@ -140,12 +142,13 @@
 		return FALSE
 	if (!LAZYLEN(area_of_effect))
 		return
-	user.Paralyze(1.5 SECONDS)
+	user.Immobilize(15)
 	dir = dir_to_target
 	playsound(get_turf(user), 'sound/weapons/fixer/generic/sheath2.ogg', 75, 0, 5)
 	for(var/turf/T in area_of_effect)
-		new /obj/effect/temp_visual/cult/sparks(T)
+		new /obj/effect/matchwarning(T)
 	var/slash_damage = 80
+	sleep(8)
 	playsound(get_turf(user), 'sound/weapons/fixer/generic/blade3.ogg', 100, 0, 5)
 	for(var/turf/T in area_of_effect)
 		new /obj/effect/temp_visual/smash_effect(T)
@@ -153,6 +156,24 @@
 			if(L != user)
 				continue
 			L.deal_damage(slash_damage, RED_DAMAGE, source = user, attack_type = (ATTACK_TYPE_MELEE))
+
+/obj/effect/matchwarning
+	name = "Fourth Match Flame Warning"
+	desc = "A target warning you of the ingulfing flame"
+	icon = 'icons/effects/effects.dmi'
+	icon_state = "matchwarn"
+	move_force = INFINITY
+	pull_force = INFINITY
+	generic_canpass = FALSE
+	movement_type = PHASING | FLYING
+	var/lifetime = 0.9 SECONDS
+	layer = POINT_LAYER
+
+/obj/effect/matchwarning/Initialize()
+	addtimer(CALLBACK(src, PROC_REF(fadeaway)), lifetime)
+
+/obj/effect/matchwarning/proc/fadeaway()
+	qdel(src)
 
 /obj/item/abnosync
 	name = "Blank Abnormality Sync Page"

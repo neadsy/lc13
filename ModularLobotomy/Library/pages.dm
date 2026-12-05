@@ -55,107 +55,67 @@
 	name = "Fourth Match Flame"
 	desc = "On activation, this page will perform a large AOE attack infront of the user."
 	activation_lines = list("Step-by-Step, burn into pitch black char...", "You'll leave me when the last match goes out, wont you?", "This light is my only hope...")
-	cooldown = 120 SECONDS
-	cost = 50
+	cooldown = 0
+	cost = -50
 
 /obj/item/abnoattack/matchflame/attack_self(mob/living/carbon/human/user)
-	..()
+	if(user.sanityhealth <= cost + 5)
+		to_chat(user, span_warning("You do not have enough sanity to use this page!"))
+		return FALSE
+	if(cooldown > world.time)
+		to_chat(user, span_warning("This page is on cooldown for [cooldown - world.time] seconds."))
+		return FALSE
+	user.adjustSanityLoss(cost)
+	cooldown = world.time + 120 SECONDS
+	user.Immobilize(15)
 	var/dir_to_target = user.dir
-	if(dir_to_target == NORTHWEST || dir_to_target == NORTHEAST)
-		dir_to_target = 1
-	if(dir_to_target == SOUTHWEST || dir_to_target == SOUTHEAST)
-		dir_to_target = 2
-	var/turf/source_turf = get_turf(user)
+	var/turf/source_turf = get_step(get_turf(user), dir_to_target)
 	var/turf/area_of_effect = list()
 	var/turf/middle_line = list()
-	var/slash_width = 4
-	var/slash_length = 4
-	if(dir_to_target == 4)
-		middle_line = getline(get_step(user, EAST), get_ranged_target_turf(source_turf, EAST, slash_length))
-		for(var/turf/T in middle_line)
-			if(T.density)
+	var/upline = NORTH
+	var/downline = SOUTH
+	var/smash_length = 3
+	var/smash_width = 5
+	var/slash_damage = 70
+	playsound(get_turf(user), 'sound/weapons/bladeslice.ogg', 50, 0, 5)
+	middle_line = getline(source_turf, get_ranged_target_turf(source_turf, dir_to_target, smash_length))
+	if(dir_to_target == NORTH || dir_to_target == SOUTH)
+		upline = EAST
+		downline = WEST
+	for(var/turf/T in middle_line)
+		if(T.density)
+			break
+		for(var/turf/Y in getline(T, get_ranged_target_turf(T, upline, smash_width)))
+			if (Y.density)
 				break
-			for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
-				if (Y.density)
-					break
-				if (Y in area_of_effect)
-					continue
-				area_of_effect += Y
-			for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
-				if (U.density)
-					break
-				if (U in area_of_effect)
-					continue
-				area_of_effect += U
-	if(dir_to_target == 8)
-		middle_line = getline(get_step(user, WEST), get_ranged_target_turf(source_turf, WEST, slash_length))
-		for(var/turf/T in middle_line)
-			if(T.density)
+			if (Y in area_of_effect)
+				continue
+			area_of_effect += Y
+		for(var/turf/U in getline(T, get_ranged_target_turf(T, downline, smash_width)))
+			if (U.density)
 				break
-			for(var/turf/Y in getline(T, get_ranged_target_turf(T, NORTH, slash_width)))
-				if (Y.density)
-					break
-				if(Y in area_of_effect)
-					continue
-				area_of_effect += Y
-			for(var/turf/U in getline(T, get_ranged_target_turf(T, SOUTH, slash_width)))
-				if (U.density)
-					break
-				if (U in area_of_effect)
-					continue
-				area_of_effect += U
-	if(dir_to_target == 2)
-		middle_line = getline(get_step(user, NORTH), get_ranged_target_turf(source_turf, NORTH, slash_length))
-		for(var/turf/T in middle_line)
-			if(T.density)
+			if (U in area_of_effect)
+				continue
+			area_of_effect += U
+	if(!dir_to_target)
+		for(var/turf/TT in view(1, user))
+			if (TT.density)
 				break
-			for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
-				if (Y.density)
-					break
-				if (Y in area_of_effect)
-					continue
-				area_of_effect += Y
-			for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
-				if (U.density)
-					break
-				if (U in area_of_effect)
-					continue
-				area_of_effect += U
-	if(dir_to_target == 1)
-		middle_line = getline(get_step(user, NORTH), get_ranged_target_turf(source_turf, NORTH, slash_length))
-		for(var/turf/T in middle_line)
-			if(T.density)
-				break
-			for(var/turf/Y in getline(T, get_ranged_target_turf(T, EAST, slash_width)))
-				if (Y.density)
-					break
-				if (Y in area_of_effect)
-					continue
-				area_of_effect += Y
-			for(var/turf/U in getline(T, get_ranged_target_turf(T, WEST, slash_width)))
-				if (U.density)
-					break
-				if (U in area_of_effect)
-					continue
-				area_of_effect += U
-	else
-		return FALSE
+			if (TT in area_of_effect)
+				continue
+			area_of_effect |= TT
 	if (!LAZYLEN(area_of_effect))
 		return
-	user.Immobilize(15)
-	dir = dir_to_target
-	playsound(get_turf(user), 'sound/weapons/fixer/generic/sheath2.ogg', 75, 0, 5)
+	user.dir = dir_to_target
 	for(var/turf/T in area_of_effect)
 		new /obj/effect/matchwarning(T)
-	var/slash_damage = 80
-	sleep(8)
-	playsound(get_turf(user), 'sound/weapons/fixer/generic/blade3.ogg', 100, 0, 5)
 	for(var/turf/T in area_of_effect)
 		new /obj/effect/temp_visual/smash_effect(T)
 		for(var/mob/living/L in T)
-			if(L != user)
-				continue
 			L.deal_damage(slash_damage, RED_DAMAGE, source = user, attack_type = (ATTACK_TYPE_MELEE))
+
+/obj/item/abnoattack/matchflame/proc/Slash()
+
 
 /obj/effect/matchwarning
 	name = "Fourth Match Flame Warning"
@@ -166,10 +126,11 @@
 	pull_force = INFINITY
 	generic_canpass = FALSE
 	movement_type = PHASING | FLYING
-	var/lifetime = 0.9 SECONDS
+	var/lifetime = 1 SECONDS
 	layer = POINT_LAYER
 
 /obj/effect/matchwarning/Initialize()
+	..()
 	addtimer(CALLBACK(src, PROC_REF(fadeaway)), lifetime)
 
 /obj/effect/matchwarning/proc/fadeaway()

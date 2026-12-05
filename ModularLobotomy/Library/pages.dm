@@ -75,7 +75,7 @@
 	var/turf/middle_line = list()
 	var/upline = NORTH
 	var/downline = SOUTH
-	var/smash_length = 3
+	var/smash_length = 2
 	var/smash_width = 2
 	var/slash_damage = 70
 	playsound(get_turf(user), 'sound/weapons/bladeslice.ogg', 50, 0, 5)
@@ -114,9 +114,8 @@
 	var/t1 = get_step(get_turf(user), dir_to_target)
 	var/t2 = get_step(t1, upline)
 	var/t3 = get_step(t2, upline)
-	var/obj/effect/matchslash/S = new /obj/effect/matchslash
-	S.dir = dir_to_target
-	new S(t3)
+	for(var/turf/slashturf in t3)
+		new /obj/effect/matchslash
 	for(var/turf/T in area_of_effect)
 		for(var/mob/living/L in T)
 			L.deal_damage(slash_damage, RED_DAMAGE, source = user, attack_type = (ATTACK_TYPE_MELEE))
@@ -150,7 +149,8 @@
 	pull_force = INFINITY
 	generic_canpass = FALSE
 	movement_type = PHASING | FLYING
-	var/lifetime = 7.2
+	var/lifetime = 1.2 SECONDS
+	layer = POINT_LAYER
 
 /obj/effect/matchslash/Initialize()
 	..()

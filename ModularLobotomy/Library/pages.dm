@@ -66,6 +66,7 @@
 		to_chat(user, span_warning("This page is on cooldown for [cooldown - world.time] seconds."))
 		return FALSE
 	user.adjustSanityLoss(cost)
+	user.say(pick(activation_lines))
 	cooldown = world.time + 120 SECONDS
 	user.Immobilize(15)
 	var/dir_to_target = user.dir
@@ -75,7 +76,7 @@
 	var/upline = NORTH
 	var/downline = SOUTH
 	var/smash_length = 3
-	var/smash_width = 5
+	var/smash_width = 2
 	var/slash_damage = 70
 	playsound(get_turf(user), 'sound/weapons/bladeslice.ogg', 50, 0, 5)
 	middle_line = getline(source_turf, get_ranged_target_turf(source_turf, dir_to_target, smash_length))
@@ -109,12 +110,16 @@
 	user.dir = dir_to_target
 	for(var/turf/T in area_of_effect)
 		new /obj/effect/matchwarning(T)
+	sleep(10)
+	var/t1 = get_step(get_turf(user), dir_to_target)
+	var/t2 = get_step(t1, upline)
+	var/t3 = get_step(t2, upline)
+	var/obj/effect/matchslash/S = new /obj/effect/matchslash
+	S.dir = dir_to_target
+	new S(t3)
 	for(var/turf/T in area_of_effect)
-		new /obj/effect/temp_visual/smash_effect(T)
 		for(var/mob/living/L in T)
 			L.deal_damage(slash_damage, RED_DAMAGE, source = user, attack_type = (ATTACK_TYPE_MELEE))
-
-/obj/item/abnoattack/matchflame/proc/Slash()
 
 
 /obj/effect/matchwarning
@@ -134,6 +139,24 @@
 	addtimer(CALLBACK(src, PROC_REF(fadeaway)), lifetime)
 
 /obj/effect/matchwarning/proc/fadeaway()
+	qdel(src)
+
+/obj/effect/matchslash
+	name = "Fourth Match Flame"
+	desc = "This light is my only hope..."
+	icon = 'icons/effects/160x160.dmi'
+	icon_state = "matchflame"
+	move_force = INFINITY
+	pull_force = INFINITY
+	generic_canpass = FALSE
+	movement_type = PHASING | FLYING
+	var/lifetime = 7.2
+
+/obj/effect/matchslash/Initialize()
+	..()
+	addtimer(CALLBACK(src, PROC_REF(fadeaway)), lifetime)
+
+/obj/effect/matchslash/proc/fadeaway()
 	qdel(src)
 
 /obj/item/abnosync

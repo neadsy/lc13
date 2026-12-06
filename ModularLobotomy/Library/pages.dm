@@ -182,3 +182,7 @@
 
 /obj/item/abnosync/attack_self(mob/living/carbon/human/user)
 	user.say(pick(activation_lines))
+	if(In_use == TRUE)
+		In_use = FALSE
+	else
+		In_use = TRUE

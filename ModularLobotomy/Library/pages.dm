@@ -111,11 +111,7 @@
 	for(var/turf/T in area_of_effect)
 		new /obj/effect/matchwarning(T)
 	sleep(10)
-	var/t1 = get_step(get_turf(user), dir_to_target)
-	var/t2 = get_step(t1, upline)
-	var/t3 = get_step(t2, upline)
-	for(var/turf/slashturf in t3)
-		new /obj/effect/matchslash
+	new /obj/effect/matchslash
 	for(var/turf/T in area_of_effect)
 		for(var/mob/living/L in T)
 			L.deal_damage(slash_damage, RED_DAMAGE, source = user, attack_type = (ATTACK_TYPE_MELEE))
@@ -182,7 +178,7 @@
 
 /obj/item/abnosync/attack_self(mob/living/carbon/human/user)
 	user.say(pick(activation_lines))
-	if(In_use == TRUE)
-		In_use = FALSE
+	if(in_use == TRUE)
+		in_use = FALSE
 	else
-		In_use = TRUE
+		in_use = TRUE

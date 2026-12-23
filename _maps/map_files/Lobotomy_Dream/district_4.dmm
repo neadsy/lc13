@@ -782,7 +782,7 @@
 	dir = 8
 	},
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "ed" = (
 /obj/structure/chair/comfy/beige,
 /obj/item/ego_weapon/aedd,
@@ -1809,6 +1809,9 @@
 /obj/structure/sign/ordealmonitor{
 	pixel_x = -32
 	},
+/obj/machinery/button/indestructible{
+	id = "traininglockdown"
+	},
 /turf/closed/indestructible/reinforced/old,
 /area/department_main/training)
 "jR" = (
@@ -1856,10 +1859,11 @@
 /turf/open/floor/grass,
 /area/department_main/architecture)
 "kd" = (
-/obj/machinery/disposal/bin,
-/obj/structure/disposalpipe/trunk,
-/turf/open/indestructible/hotelwood,
-/area/city/shop)
+/obj/machinery/button/indestructible{
+	id = "traininglockdown"
+	},
+/turf/closed/indestructible/reinforced/old,
+/area/department_main/safety)
 "ke" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 8
@@ -2130,7 +2134,7 @@
 /obj/effect/turf_decal/siding/brown,
 /obj/effect/landmark/latejoin,
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "lS" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /mob/living/simple_animal/hostile/ordeal/steel_dawn,
@@ -2923,8 +2927,9 @@
 /turf/open/floor/carpet/orange,
 /area/department_main/training)
 "qP" = (
-/turf/open/space/basic,
-/area/space)
+/obj/machinery/enkrush_func/safety,
+/turf/open/floor/carpet/green,
+/area/department_main/safety)
 "qR" = (
 /obj/structure/bodycontainer/extraction,
 /obj/effect/decal/cleanable/dirt,
@@ -3067,7 +3072,7 @@
 	},
 /obj/effect/landmark/latejoin,
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "rZ" = (
 /obj/machinery/facility_holomap,
 /turf/closed/indestructible/reinforced/old,
@@ -3262,8 +3267,10 @@
 /turf/open/floor/pod,
 /area/city/shop)
 "ts" = (
-/turf/closed/indestructible/rock,
-/area/city/shop)
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/enkrush_func/control,
+/turf/open/floor/plating,
+/area/department_main/control)
 "tt" = (
 /obj/effect/turf_decal/plaque{
 	alpha = 230;
@@ -3485,7 +3492,7 @@
 	},
 /obj/effect/landmark/latejoin,
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "uZ" = (
 /obj/effect/turf_decal/siding/red{
 	dir = 4
@@ -3621,11 +3628,7 @@
 /area/department_main/safety)
 "vP" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/showcase/machinery{
-	desc = "A server for the information department. Stores information.";
-	icon_state = "blackbox";
-	name = "Information Server"
-	},
+/obj/machinery/enkrush_func/info,
 /turf/open/floor/carpet/purple,
 /area/department_main/information)
 "vR" = (
@@ -3691,7 +3694,7 @@
 	},
 /obj/effect/landmark/latejoin,
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "wu" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /mob/living/simple_animal/hostile/fairyswarm,
@@ -3752,7 +3755,7 @@
 	pixel_y = 7
 	},
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "wO" = (
 /turf/open/floor/plating/rust,
 /area/department_main/discipline)
@@ -3777,7 +3780,7 @@
 "wU" = (
 /obj/machinery/door/airlock/wood,
 /turf/open/floor/facility/dark,
-/area/city/shop)
+/area/city/house)
 "wV" = (
 /obj/machinery/light,
 /turf/open/floor/plasteel/grimy,
@@ -4816,9 +4819,9 @@
 /turf/open/floor/carpet/red,
 /area/department_main/discipline)
 "EH" = (
-/obj/structure/curtain/bounty,
-/turf/closed/indestructible/opsglass,
-/area/city/shop)
+/obj/machinery/enkrush_func/training,
+/turf/open/floor/carpet/orange,
+/area/department_main/training)
 "EM" = (
 /obj/machinery/door/poddoor,
 /turf/open/space/basic,
@@ -5162,7 +5165,7 @@
 	pixel_y = 7
 	},
 /turf/open/floor/carpet/orange,
-/area/city/shop)
+/area/city/house)
 "HV" = (
 /obj/item/kirbyplants{
 	icon_state = "plant-18"
@@ -6452,6 +6455,10 @@
 "Sf" = (
 /obj/machinery/door/poddoor/ert{
 	id = "safetylockdown";
+	name = "site burial lockdown"
+	},
+/obj/machinery/door/poddoor/ert{
+	id = "traininglockdown";
 	name = "site burial lockdown"
 	},
 /turf/open/floor/plating,
@@ -28911,7 +28918,7 @@ ZL
 ZL
 ZL
 zW
-qO
+EH
 qO
 Kb
 Fx
@@ -33884,14 +33891,14 @@ sl
 sl
 sl
 oB
-gh
-gh
-gh
-gh
-gh
-gh
-gh
-gh
+mg
+mg
+mg
+mg
+mg
+mg
+mg
+mg
 Nf
 Nf
 mg
@@ -34141,14 +34148,14 @@ sl
 rx
 sl
 ST
-gh
-JQ
-JQ
-JQ
-JQ
-JQ
-kd
-bz
+mg
+tN
+tN
+tN
+tN
+tN
+az
+ie
 dz
 kw
 ie
@@ -34398,14 +34405,14 @@ sl
 wH
 sl
 IF
-EH
-JQ
+mv
+tN
 ws
 eb
 rY
-JQ
-JQ
-gh
+tN
+tN
+mg
 tN
 tN
 tN
@@ -34655,13 +34662,13 @@ sl
 rx
 sl
 IF
-EH
-JQ
+mv
+tN
 uS
 wL
 lR
-JQ
-JQ
+tN
+tN
 wU
 tN
 tN
@@ -34912,14 +34919,14 @@ sl
 sl
 sl
 IF
-gh
-JQ
+mg
+tN
 uS
 HU
 lR
-JQ
-JQ
-gh
+tN
+tN
+mg
 mg
 mg
 mg
@@ -35177,9 +35184,9 @@ ku
 tN
 tN
 mg
-ts
-ts
-ts
+ZL
+ZL
+ZL
 ZL
 ZL
 Ms
@@ -35434,9 +35441,9 @@ tN
 tN
 tN
 mg
-ts
-ts
-ts
+ZL
+ZL
+ZL
 ZL
 ZL
 Ms
@@ -35691,9 +35698,9 @@ tN
 tN
 tN
 mg
-ts
-ts
-ts
+ZL
+ZL
+ZL
 ZL
 tn
 et
@@ -35948,9 +35955,9 @@ tN
 tN
 tN
 mg
-ts
-ts
-ts
+ZL
+ZL
+ZL
 gh
 tn
 eh
@@ -36602,8 +36609,8 @@ RX
 RX
 RX
 RX
-qP
-qP
+ZL
+ZL
 Ap
 Ap
 lq
@@ -38457,7 +38464,7 @@ mM
 mM
 kE
 lj
-BP
+ts
 op
 wd
 Ou
@@ -46386,7 +46393,7 @@ qR
 Kn
 Cz
 qR
-cu
+kd
 Ns
 Xr
 lr
@@ -47678,7 +47685,7 @@ Vv
 zv
 eU
 eU
-gz
+qP
 jt
 su
 hA

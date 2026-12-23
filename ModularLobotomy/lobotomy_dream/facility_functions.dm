@@ -7,12 +7,17 @@
 	anchored = TRUE
 	var/department
 	var/repaired = FALSE
+	var/repair_state = 0
 	var/fixed_state = "exonet_node"
 	var/fix_announcement
+	var/fix_hint = "The panel is closed shut with a few screws"
 
 //Unless we make a more complex way to fix them, I suggest adding a required item to fix, atleast for now. Maybe we can implement something like that later?
 //	var/required_item
 
+/obj/machinery/enkrush_func/examine(mob/user)
+	. = ..()
+	to_chat(user, span_notice("[fix_hint]"))
 
 //Checks if a certain department was fixed. If it was, return FALSE, if not. Return TRUE.
 /proc/func_check(department)
@@ -21,19 +26,46 @@
 	else
 		return FALSE
 
-/obj/machinery/enkrush_func/proc/fix_department(user, announcement)
+/obj/machinery/enkrush_func/proc/fix_department(user, fix_announcement)
 	icon_state = fixed_state
 	repaired = TRUE
 	balloon_alert(user, "You fix the [src].")
 	SSlobotomy_corp.fixed_departments[department] = TRUE
-	priority_announce(announcement ,"Facility Announcement")
+	priority_announce(fix_announcement, "Facility Announcement")
 
 /obj/machinery/enkrush_func/attackby(obj/item/P, mob/user, params)
-	if(repaired == FALSE)
-		if(!fix_announcement)
-			fix_announcement = "The [src] has been fixed."
-		fix_department(user, fix_announcement)
-		return
+	switch(repair_state)
+		if(0)
+			if(P.tool_behaviour == TOOL_SCREWDRIVER)
+				to_chat(user, span_notice("You start to disconnect the display..."))
+				if(P.use_tool(src, user, 20, volume=50))
+					to_chat(user, span_notice("The shattered display scatters around your feet..."))
+					++repair_state
+					fix_hint = "The circuitry has been destroyed and needs to be prepared for replacement."
+				return
+		if(1)
+			if(P.tool_behaviour == TOOL_WIRECUTTER)
+				P.play_tool_sound(src)
+				to_chat(user, span_notice("You remove the crushed and twisted cables."))
+				++repair_state
+				fix_hint = "It is missing wires."
+				return
+		if(2)
+			if(istype(P, /obj/item/stack/cable_coil))
+				if(!P.tool_start_check(user, amount=5))
+					return
+				to_chat(user, span_notice("You begin to reconnect the wiring..."))
+				if(P.use_tool(src, user, 20, volume=50, amount=5))
+					if(repair_state != 2)
+						return
+					to_chat(user, span_notice("You've successfully repaired the internals of the [src]."))
+					++repair_state
+					fix_hint = "The front panel is unscrewed."
+		if(3)
+			if(P.tool_behaviour == TOOL_SCREWDRIVER)
+				to_chat(user, span_notice("You start to reconnect the display..."))
+				if(P.use_tool(src, user, 20, volume=50))
+					fix_department()
 
 /obj/machinery/enkrush_func/info
 	name = "Information Processing Console"
@@ -51,13 +83,8 @@
 	icon_state = "exonet_node_off"
 	department = "Training"
 
-/obj/machinery/enkrush_func/
-	name = "Disciplinary Whatever Come Up For A Better Name Before The Test"
-	icon_state = "exonet_node_off"
-	department = "Disciplinary"
-
 /obj/machinery/enkrush_func/control
-	name = "Control Department Whatevs"
+	name = "Primary Qlipoth Deterrence Control Node"
 	icon_state = "exonet_node_off"
 	department = "Control"
 
@@ -67,7 +94,6 @@
 		if(istype(C.mob, /mob/living/carbon))
 			C.mob:attributes["Fortitude"].level_buff -= ENKRUSH_DEBUFF
 			C.mob:attributes["Prudence"].level_buff -= ENKRUSH_DEBUFF
-
 
 /obj/machinery/enkrush_func/training/fix_department()
 	..()

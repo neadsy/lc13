@@ -122,5 +122,5 @@
 	icon = 'icons/obj/mining.dmi'
 	icon_state = "lcorp"//todo: make new inhands for these; currently uses the base type
 	w_class = WEIGHT_CLASS_BULKY//
-	toolspeed = 0.8//refer to mining_tools.dm for other picks
+	toolspeed = 0.6//refer to mining_tools.dm for other picks
 	custom_price = 200

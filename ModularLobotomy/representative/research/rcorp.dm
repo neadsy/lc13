@@ -59,12 +59,14 @@
 	research_desc = "We'll allow you the supply of some of our 4th pack rabbits, they're a little pricey though."
 	cost = AVERAGE_RESEARCH_PRICE
 	corp = R_CORP_REP
+	ert = TRUE
 
 /datum/data/lc13research/fifthpack
 	research_name = "5th Pack"
 	research_desc = "We'll give you some of our shoddy 5th pack, they're not as good as the 4th pack but they're cheap."
 	cost = LOW_RESEARCH_PRICE
 	corp = R_CORP_REP
+	ert = TRUE
 
 // ERTs
 

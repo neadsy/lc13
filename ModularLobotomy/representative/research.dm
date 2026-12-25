@@ -13,6 +13,8 @@
 	//research required for this to appear.
 	//I tried making this a list but the methods i used didnt work. -IP
 	var/required_research
+	// This is used for Lobotomy Dream (enkephalin rush) to ensure ERTs are not called. Fuck my life.
+	var/ert = FALSE
 
 //Pre loaded with making researched true since most researches will only happen once.
 /datum/data/lc13research/proc/ResearchEffect(obj/structure/representative_console/requester)

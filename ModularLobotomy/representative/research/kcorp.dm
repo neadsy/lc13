@@ -80,6 +80,7 @@
 	cost = AVERAGE_RESEARCH_PRICE
 	corp = K_CORP_REP
 	mobspawner_type = /obj/effect/mob_spawn/human/supplypod/r_corp/kcorp_call
+	ert = TRUE
 
 /datum/data/lc13research/mobspawner/k3team
 	research_name = "Class 3 Strike Team"
@@ -88,6 +89,7 @@
 	corp = K_CORP_REP
 	required_research = /datum/data/lc13research/mobspawner/k1team
 	mobspawner_type = /obj/effect/mob_spawn/human/supplypod/r_corp/kcorp_call/level3
+	ert = TRUE
 
 //Free kill team, only unlocks when you actually should use it.
 /datum/data/lc13research/mobspawner/kteamkill
@@ -97,6 +99,7 @@
 	corp = K_CORP_REP
 	required_research = /datum/data/lc13research/mobspawner/k1team
 	mobspawner_type = /obj/effect/mob_spawn/human/supplypod/r_corp/kcorp_call/killteam
+	ert = TRUE
 
 /datum/data/lc13research/mobspawner/kteamkill/ResearchEffect(obj/structure/representative_console/requester)
 	minor_announce("Attention all L-Corp branch employees. We have discovered unauthorized usage of our equipment. An Asset Protection Team is enroute to your location.", "K Corp HQ Update:", TRUE)

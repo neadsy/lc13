@@ -58,3 +58,4 @@
 	cost = AVERAGE_RESEARCH_PRICE
 	corp = ALL_REP_RESEARCH
 	mobspawner_type = /obj/effect/mob_spawn/human/supplypod/r_corp/zwei_call
+	ert = TRUE

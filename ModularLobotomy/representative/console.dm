@@ -95,6 +95,8 @@
 	dat += " ----------------------------<br>"
 	for(var/datum/data/lc13research/R in research_list)
 		if(!LAZYFIND(researched_stuff, R) && R.CanResearch(src))
+			if(R.ert == TRUE && SSmaptype.maptype == "enkephalin_rush")
+				return FALSE
 			dat += " <A href='byond://?src=[REF(src)];research=[REF(R)]'>[R.research_name] ([R.cost] PE)</A><br>"
 			dat += "	:[R.research_desc] <br>"
 			dat += " -----<br>"

@@ -6,6 +6,7 @@
 	name = "shipping container"
 	desc = "A steel shipping container, dented and repainted more than once."
 	icon = 'ModularLobotomy/_Lobotomyicons/containers.dmi'
+
 	icon_state = "plain_rust"
 	density = TRUE
 	anchored = TRUE

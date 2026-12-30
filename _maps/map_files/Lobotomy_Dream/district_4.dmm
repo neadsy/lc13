@@ -171,9 +171,6 @@
 /turf/open/floor/plating,
 /area/facility_hallway/control)
 "aX" = (
-/obj/structure/railing/corner{
-	dir = 1
-	},
 /obj/effect/turf_decal/stripes/corner{
 	dir = 1
 	},
@@ -285,7 +282,7 @@
 /turf/open/indestructible/hotelwood,
 /area/city/house)
 "bx" = (
-/obj/machinery/door/poddoor/shutters/indestructible,
+/obj/machinery/door/poddoor/shutters/preopen,
 /turf/open/floor/plating,
 /area/facility_hallway/architecture)
 "bz" = (
@@ -577,6 +574,15 @@
 	},
 /turf/open/floor/facility/dark,
 /area/city/house)
+"cZ" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing{
+	dir = 6
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "db" = (
 /obj/structure/fence{
 	pixel_x = -16
@@ -876,9 +882,6 @@
 /turf/open/floor/carpet/orange,
 /area/department_main/training)
 "eJ" = (
-/obj/structure/railing{
-	dir = 8
-	},
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
@@ -894,15 +897,11 @@
 /turf/open/floor/plating,
 /area/department_main/training)
 "eN" = (
-/obj/docking_port/stationary{
-	dwidth = 3;
-	height = 5;
-	id = "ER2";
-	name = "briah floor";
-	width = 6
+/obj/machinery/light/small{
+	dir = 8
 	},
-/turf/open/floor/plasteel/elevatorshaft,
-/area/facility_hallway/architecture)
+/turf/open/indestructible/hotelwood,
+/area/city/house)
 "eP" = (
 /obj/effect/turf_decal/road/line_dash{
 	dir = 4
@@ -1410,6 +1409,15 @@
 	},
 /turf/open/floor/plating/rust,
 /area/department_main/control)
+"hU" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing/corner{
+	dir = 1
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "hV" = (
 /obj/machinery/light{
 	dir = 1
@@ -1551,10 +1559,18 @@
 /obj/machinery/computer/extraction_cargo/records,
 /turf/open/floor/carpet/black,
 /area/department_main/records)
+"it" = (
+/obj/structure/sign/departments/info{
+	pixel_x = 32
+	},
+/turf/closed/mineral/random/facility/briah,
+/area/facility_hallway/training)
 "ix" = (
-/obj/structure/sign/departments/info,
-/turf/closed/indestructible/reinforced/old,
-/area/department_main/information)
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/open/indestructible/hotelwood,
+/area/city/house)
 "iA" = (
 /obj/structure/table/optable,
 /obj/effect/decal/cleanable/dirt,
@@ -1602,10 +1618,7 @@
 /turf/open/floor/pod,
 /area/city/shop)
 "iN" = (
-/obj/machinery/door/poddoor/ert{
-	id = "safetylockdown";
-	name = "site burial lockdown"
-	},
+/obj/machinery/door/poddoor/preopen,
 /turf/open/floor/plating,
 /area/facility_hallway/discipline)
 "iP" = (
@@ -1660,9 +1673,6 @@
 /turf/open/floor/plating,
 /area/facility_hallway/training)
 "jn" = (
-/obj/structure/railing{
-	dir = 4
-	},
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
@@ -1774,9 +1784,12 @@
 /turf/open/lava/enkephalin,
 /area/facility_hallway/control)
 "jJ" = (
-/obj/structure/sign/departments/discipline,
-/turf/closed/indestructible/reinforced/old,
-/area/department_main/information)
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/departments/safety{
+	pixel_x = 32
+	},
+/turf/open/floor/plating/rust,
+/area/facility_hallway/safety)
 "jK" = (
 /obj/structure/table/wood,
 /obj/item/clothing/accessory/armband/lobotomy/training,
@@ -1871,9 +1884,11 @@
 /turf/open/floor/plating/rust,
 /area/department_main/training)
 "kh" = (
-/obj/structure/sign/departments/discipline,
-/turf/closed/indestructible/reinforced/old,
-/area/department_main/discipline)
+/obj/structure/sign/departments/discipline{
+	pixel_x = -32
+	},
+/turf/open/floor/plating,
+/area/facility_hallway/discipline)
 "ki" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 4
@@ -2066,9 +2081,11 @@
 /turf/open/floor/mineral/titanium/tiled/white,
 /area/city)
 "lp" = (
-/obj/structure/sign/departments/l_corp,
-/turf/closed/indestructible/reinforced/old,
-/area/facility_hallway/control)
+/obj/structure/sign/departments/discipline{
+	pixel_x = 32
+	},
+/turf/closed/mineral/random/facility/atzliuth,
+/area/facility_hallway/discipline)
 "lq" = (
 /turf/open/floor/plating,
 /area/department_main/discipline)
@@ -2318,6 +2335,19 @@
 	},
 /turf/open/floor/plating/rust,
 /area/department_main/safety)
+"nj" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing/corner,
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
+"nm" = (
+/obj/structure/sign/departments/discipline{
+	pixel_y = 32
+	},
+/turf/open/floor/plating,
+/area/department_main/information)
 "no" = (
 /mob/living/simple_animal/hostile/ordeal/amber_noon,
 /turf/open/floor/plating,
@@ -2702,6 +2732,10 @@
 /obj/item/stack/tile/material,
 /turf/open/floor/pod,
 /area/city/shop)
+"oW" = (
+/obj/machinery/light,
+/turf/open/indestructible/hotelwood,
+/area/city/house)
 "oY" = (
 /obj/structure/fluff/broken_flooring,
 /turf/closed/mineral/random/facility,
@@ -2804,9 +2838,7 @@
 /turf/open/floor/carpet/royalblue,
 /area/city/house)
 "pY" = (
-/mob/living/simple_animal/hostile/abnormality/forsaken_murderer{
-	health = 1000
-	},
+/obj/effect/landmark/abnospawn/lobotomy_dream/he,
 /turf/open/floor/plating,
 /area/facility_hallway/control)
 "pZ" = (
@@ -2991,7 +3023,6 @@
 /turf/closed/indestructible/reinforced/old,
 /area/department_main/records)
 "ru" = (
-/obj/structure/railing,
 /obj/effect/turf_decal/stripes/line,
 /turf/open/lava/enkephalin,
 /area/facility_hallway/control)
@@ -3046,6 +3077,9 @@
 /obj/structure/fluff/broken_flooring{
 	dir = 8
 	},
+/obj/structure/sign/departments/info{
+	pixel_y = 32
+	},
 /turf/open/floor/plating,
 /area/facility_hallway/control)
 "rQ" = (
@@ -3095,6 +3129,15 @@
 /obj/machinery/regenerator,
 /turf/open/floor/pod,
 /area/city/shop)
+"sp" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing/corner{
+	dir = 4
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "su" = (
 /obj/machinery/sleeper/syndie,
 /obj/effect/mob_spawn/human/clerk,
@@ -3111,6 +3154,12 @@
 "sx" = (
 /obj/effect/golden_bough{
 	pixel_y = 15
+	},
+/obj/structure/plaque/static_plaque/golden{
+	layer = 2;
+	pixel_y = 32;
+	name = "Golden Bough Sign";
+	desc = "A sign indicating where the golden bough is held. This is your last stop"
 	},
 /turf/open/floor/plasteel/dark,
 /area/department_main/discipline)
@@ -3192,6 +3241,9 @@
 "ta" = (
 /obj/structure/fluff/broken_flooring{
 	dir = 8
+	},
+/obj/structure/sign/departments/info{
+	pixel_x = 32
 	},
 /turf/open/floor/plating/rust,
 /area/facility_hallway/training)
@@ -3507,15 +3559,18 @@
 /turf/open/indestructible/hotelwood,
 /area/city/house)
 "vb" = (
-/obj/structure/sign/departments/safety,
-/turf/closed/indestructible/reinforced/old,
-/area/department_main/safety)
-"ve" = (
-/obj/machinery/light/warm{
-	dir = 1
+/obj/structure/sign/departments/l_corp{
+	pixel_y = 32
 	},
-/turf/open/lava/enkephalin,
-/area/facility_hallway/control)
+/turf/open/floor/city/road,
+/area/city)
+"ve" = (
+/obj/machinery/door/poddoor/preopen,
+/obj/structure/sign/departments/discipline{
+	pixel_x = 32
+	},
+/turf/open/floor/plating,
+/area/department_main/discipline)
 "vg" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -3559,21 +3614,21 @@
 /obj/effect/spawner/lootdrop/cigbutt,
 /turf/open/floor/plating/rust,
 /area/city)
-"vz" = (
+"vy" = (
 /obj/structure/lattice/lava/enkephalin,
 /obj/structure/railing{
-	dir = 8
+	dir = 10
 	},
-/obj/effect/turf_decal/stripes/red{
-	dir = 8
+/turf/open/water/cursed_spring{
+	color = "Green"
 	},
-/mob/living/simple_animal/hostile/fairy_mass,
-/turf/open/lava/enkephalin{
-	color = "000001";
-	desc = "A strange inky substance that melts your skin to the touch, inexplainably linked to lobotomy corporation";
-	name = "Cogito"
+/area/facility_hallway/control)
+"vz" = (
+/obj/structure/sign/departments/discipline{
+	pixel_y = 32
 	},
-/area/department_main/architecture)
+/turf/open/floor/carpet/purple,
+/area/department_main/information)
 "vA" = (
 /obj/effect/turf_decal/tile/brown,
 /obj/effect/turf_decal/tile/brown{
@@ -3685,6 +3740,9 @@
 /area/department_main/extraction)
 "wq" = (
 /obj/machinery/computer/camera_advanced/manager/representative,
+/obj/machinery/light/small{
+	dir = 1
+	},
 /turf/open/indestructible/hotelwood,
 /area/city/shop)
 "ws" = (
@@ -3696,10 +3754,12 @@
 /turf/open/floor/carpet/orange,
 /area/city/house)
 "wu" = (
-/obj/structure/flora/ausbushes/fullgrass,
-/mob/living/simple_animal/hostile/fairyswarm,
-/turf/open/floor/grass,
-/area/department_main/architecture)
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/departments/info{
+	pixel_x = -32
+	},
+/turf/open/floor/plating/rust,
+/area/facility_hallway/safety)
 "wy" = (
 /obj/structure/table/wood/fancy/green,
 /obj/item/shears,
@@ -3844,6 +3904,9 @@
 "xs" = (
 /mob/living/simple_animal/hostile/ordeal/beanstalk_corrosion,
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/departments/safety{
+	pixel_x = 32
+	},
 /turf/open/floor/plating/rust,
 /area/facility_hallway/safety)
 "xu" = (
@@ -4181,7 +4244,12 @@
 	dir = 4
 	},
 /obj/structure/lattice/lava/enkephalin,
-/turf/open/lava/enkephalin,
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
 /area/facility_hallway/control)
 "zS" = (
 /obj/structure/template_vendor,
@@ -4384,16 +4452,11 @@
 /turf/open/floor/circuit/telecomms/mainframe,
 /area/lce/support/telecomms)
 "BD" = (
-/obj/docking_port/stationary{
-	dwidth = 3;
-	height = 5;
-	id = "ER1";
-	name = "briah floor";
-	width = 6;
-	dir = 2
+/obj/structure/sign/departments/control{
+	pixel_y = 32
 	},
-/turf/open/floor/plasteel/elevatorshaft,
-/area/department_main/architecture)
+/turf/open/floor/plating/rust,
+/area/facility_hallway/control)
 "BE" = (
 /obj/machinery/telecomms/server/presets/security,
 /turf/open/floor/circuit/telecomms/mainframe,
@@ -4511,7 +4574,9 @@
 /area/city)
 "CQ" = (
 /obj/structure/lattice/lava/enkephalin,
-/turf/open/lava/enkephalin,
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
 /area/facility_hallway/control)
 "CR" = (
 /obj/structure/fence{
@@ -4956,20 +5021,12 @@
 /turf/open/floor/plasteel/dark,
 /area/city)
 "Gh" = (
-/obj/structure/lattice/lava/enkephalin,
-/obj/structure/railing{
-	dir = 4
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sign/departments/info{
+	pixel_y = 32
 	},
-/obj/effect/turf_decal/stripes/red{
-	dir = 4
-	},
-/mob/living/simple_animal/hostile/fairy_mass,
-/turf/open/lava/enkephalin{
-	color = "000001";
-	desc = "A strange inky substance that melts your skin to the touch, inexplainably linked to lobotomy corporation";
-	name = "Cogito"
-	},
-/area/department_main/architecture)
+/turf/open/floor/plating,
+/area/facility_hallway/control)
 "Gk" = (
 /obj/effect/turf_decal/siding/yellow,
 /turf/open/floor/plating/rust,
@@ -5029,6 +5086,18 @@
 	risk_level = 4
 	},
 /area/facility_hallway/discipline)
+"GQ" = (
+/obj/docking_port/stationary{
+	dwidth = 3;
+	height = 5;
+	id = "epsilon_command";
+	name = "1F - Command";
+	roundstart_template = /datum/map_template/shuttle/epsilon/elevator;
+	width = 6;
+	dir = 4
+	},
+/turf/open/floor/plasteel/elevatorshaft,
+/area/facility_hallway/architecture)
 "GU" = (
 /obj/effect/turf_decal/siding/red{
 	dir = 1
@@ -5094,6 +5163,15 @@
 	},
 /turf/open/floor/plasteel,
 /area/city/house)
+"Ht" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing{
+	dir = 9
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "Hx" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 4
@@ -5261,9 +5339,6 @@
 /turf/closed/indestructible/reinforced/old,
 /area/department_main/training)
 "II" = (
-/obj/structure/railing/corner{
-	dir = 8
-	},
 /obj/effect/turf_decal/stripes/corner{
 	dir = 8
 	},
@@ -5720,14 +5795,18 @@
 /turf/closed/indestructible/reinforced/old,
 /area/department_main/information)
 "LZ" = (
-/obj/structure/sign/departments/control,
-/turf/closed/indestructible/reinforced/old,
-/area/facility_hallway/control)
+/obj/effect/landmark/latejoin,
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/open/indestructible/hotelwood,
+/area/city/house)
 "Mc" = (
-/obj/item/clothing/suit/armor/ego_gear/teth/regret,
-/obj/item/ego_weapon/regret,
+/obj/structure/sign/departments/training{
+	pixel_x = -32
+	},
 /turf/open/floor/plating,
-/area/facility_hallway/control)
+/area/facility_hallway/training)
 "Mg" = (
 /obj/effect/landmark/observer_start,
 /obj/effect/light_emitter{
@@ -5782,11 +5861,11 @@
 /turf/open/floor/carpet/red,
 /area/department_main/control)
 "MI" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
+/obj/machinery/light/small{
+	dir = 8
 	},
-/turf/open/floor/plating/ashplanet/rocky,
-/area/city)
+/turf/open/floor/carpet/royalblue,
+/area/city/house)
 "MK" = (
 /obj/effect/turf_decal/siding/red,
 /obj/structure/table/reinforced,
@@ -5855,6 +5934,11 @@
 	},
 /turf/open/floor/plasteel,
 /area/city/house)
+"Nm" = (
+/obj/machinery/door/poddoor/preopen,
+/obj/machinery/door/poddoor/preopen,
+/turf/open/floor/plating,
+/area/facility_hallway/discipline)
 "No" = (
 /obj/effect/turf_decal/siding/yellow,
 /obj/effect/decal/cleanable/dirt,
@@ -5913,7 +5997,6 @@
 /turf/closed/mineral/random/facility/briah,
 /area/department_main/training)
 "NJ" = (
-/obj/structure/railing/corner,
 /obj/effect/turf_decal/stripes/corner,
 /turf/open/lava/enkephalin,
 /area/facility_hallway/control)
@@ -5947,6 +6030,17 @@
 /obj/machinery/vending/custom/unbreakable,
 /turf/open/floor/plating,
 /area/department_main/control)
+"Ob" = (
+/obj/docking_port/stationary{
+	dwidth = 3;
+	height = 5;
+	id = "epsilon_control";
+	name = "2F - Control";
+	width = 6;
+	dir = 8
+	},
+/turf/open/floor/plasteel/elevatorshaft,
+/area/department_main/architecture)
 "Od" = (
 /obj/machinery/light/broken{
 	dir = 1
@@ -6126,6 +6220,12 @@
 	},
 /turf/open/floor/city/sidewalk,
 /area/city)
+"PB" = (
+/obj/structure/sign/departments/discipline{
+	pixel_x = -32
+	},
+/turf/closed/mineral/random/facility/atzliuth,
+/area/facility_hallway/discipline)
 "PF" = (
 /obj/effect/turf_decal/siding/purple{
 	dir = 4
@@ -6145,7 +6245,9 @@
 "PO" = (
 /obj/structure/lattice/lava/enkephalin,
 /obj/structure/lattice/lava/enkephalin,
-/turf/open/lava/enkephalin,
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
 /area/facility_hallway/control)
 "PU" = (
 /obj/machinery/monolith,
@@ -6417,14 +6519,14 @@
 /turf/open/floor/carpet/purple,
 /area/department_main/information)
 "RU" = (
-/obj/structure/plaque/static_plaque/golden{
-	layer = 2;
-	pixel_y = -2;
-	name = "Golden Bough Sign";
-	desc = "A sign indicating where the golden bough is held. This is your last stop"
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing{
+	dir = 5
 	},
-/turf/closed/indestructible/reinforced/old,
-/area/facility_hallway/architecture)
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "RW" = (
 /obj/effect/turf_decal/siding/red/corner{
 	dir = 8
@@ -6437,9 +6539,6 @@
 /turf/closed/indestructible/reinforced/old,
 /area/facility_hallway/architecture)
 "Sc" = (
-/obj/structure/railing/corner{
-	dir = 4
-	},
 /obj/effect/turf_decal/stripes/corner{
 	dir = 4
 	},
@@ -6488,6 +6587,15 @@
 /obj/item/stack/rods,
 /turf/open/floor/plating,
 /area/department_main/training)
+"SA" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "SB" = (
 /obj/machinery/vending/lobotomy_combat,
 /turf/open/floor/pod,
@@ -6506,6 +6614,12 @@
 "SL" = (
 /obj/effect/golden_bough{
 	pixel_y = 15
+	},
+/obj/structure/plaque/static_plaque/golden{
+	layer = 2;
+	pixel_y = 32;
+	name = "Golden Bough Sign";
+	desc = "A sign indicating where the golden bough is held. This is your last stop"
 	},
 /turf/open/floor/plating/rust,
 /area/department_main/discipline)
@@ -6675,7 +6789,12 @@
 	dir = 8
 	},
 /obj/structure/lattice/lava/enkephalin,
-/turf/open/lava/enkephalin,
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
 /area/facility_hallway/control)
 "Ue" = (
 /obj/effect/turf_decal/siding/purple{
@@ -6769,9 +6888,6 @@
 /turf/closed/indestructible/opshuttle,
 /area/city/shop)
 "UN" = (
-/obj/structure/railing{
-	dir = 1
-	},
 /obj/effect/turf_decal/stripes/line{
 	dir = 1
 	},
@@ -6794,6 +6910,12 @@
 	},
 /turf/open/floor/plating,
 /area/facility_hallway/control)
+"Vc" = (
+/obj/structure/sign/departments/discipline{
+	pixel_x = 32
+	},
+/turf/open/floor/plating,
+/area/facility_hallway/discipline)
 "Vg" = (
 /obj/effect/turf_decal/plaque{
 	alpha = 230;
@@ -6809,6 +6931,12 @@
 /obj/structure/table_frame/wood,
 /turf/open/floor/carpet/orange,
 /area/department_main/training)
+"Vq" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/turf/open/floor/carpet/red,
+/area/city/house)
 "Vv" = (
 /obj/item/kirbyplants{
 	anchored = 1;
@@ -6856,6 +6984,13 @@
 	risk_level = 4
 	},
 /area/facility_hallway/safety)
+"VZ" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing,
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "Wa" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/closed/mineral/random/facility/briah,
@@ -7025,6 +7160,13 @@
 /obj/item/stack/rods,
 /turf/open/floor/carpet/orange,
 /area/department_main/training)
+"XB" = (
+/obj/machinery/door/poddoor/preopen,
+/obj/structure/sign/departments/discipline{
+	pixel_x = -32
+	},
+/turf/open/floor/plating,
+/area/department_main/discipline)
 "XL" = (
 /obj/structure/mineral_door/wood,
 /turf/open/floor/plasteel/dark,
@@ -7034,12 +7176,10 @@
 /turf/open/floor/city/industrial/steelplate,
 /area/department_main/control)
 "XR" = (
-/turf/open/lava/enkephalin{
-	color = "000001";
-	desc = "A strange inky substance that melts your skin to the touch, inexplainably linked to lobotomy corporation";
-	name = "Cogito"
+/turf/open/water/deep/freshwater{
+	color = "black"
 	},
-/area/department_main/architecture)
+/area/space)
 "XS" = (
 /obj/structure/chair/office{
 	anchored = 1;
@@ -7184,7 +7324,7 @@
 /turf/open/floor/plating,
 /area/department_main/training)
 "Zq" = (
-/mob/living/simple_animal/hostile/abnormality/titania,
+/mob/living/simple_animal/hostile/Titania,
 /turf/open/floor/grass,
 /area/department_main/architecture)
 "Zr" = (
@@ -7203,9 +7343,11 @@
 /turf/open/floor/plating,
 /area/department_main/records)
 "Zv" = (
-/mob/living/simple_animal/hostile/fairyswarm,
-/turf/open/floor/grass,
-/area/department_main/architecture)
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/open/indestructible/hotelwood,
+/area/city/house)
 "Zw" = (
 /obj/effect/turf_decal/siding/red,
 /obj/structure/table/reinforced,
@@ -7222,6 +7364,15 @@
 	},
 /turf/open/floor/plating/rust,
 /area/department_main/records)
+"ZE" = (
+/obj/structure/lattice/lava/enkephalin,
+/obj/structure/railing/corner{
+	dir = 8
+	},
+/turf/open/water/cursed_spring{
+	color = "Green"
+	},
+/area/facility_hallway/control)
 "ZH" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/closed/mineral/random/facility,
@@ -29440,9 +29591,9 @@ zW
 zW
 zW
 eX
-BG
+zW
 DL
-BG
+zW
 zW
 zW
 zW
@@ -29697,9 +29848,9 @@ JI
 JI
 JI
 lP
+Mc
 JI
-JI
-JI
+Mc
 lP
 JI
 IZ
@@ -33320,7 +33471,7 @@ ZL
 ZL
 ZL
 SQ
-Mc
+kE
 kE
 kE
 SQ
@@ -33386,10 +33537,10 @@ ZL
 ZL
 mg
 pW
-Nf
+MI
 mg
 Nd
-lG
+Vq
 Ec
 ZL
 ZL
@@ -34150,9 +34301,9 @@ sl
 ST
 mg
 tN
+ix
 tN
-tN
-tN
+ix
 tN
 az
 ie
@@ -34649,7 +34800,7 @@ IF
 hb
 tg
 zc
-MI
+Lo
 zc
 zc
 zc
@@ -34672,7 +34823,7 @@ tN
 wU
 tN
 tN
-tN
+Zv
 tN
 tN
 Yv
@@ -35439,7 +35590,7 @@ tN
 tN
 tN
 tN
-tN
+oW
 mg
 ZL
 ZL
@@ -35587,11 +35738,11 @@ nt
 Ia
 Ia
 Ia
+lp
 Ow
 Ow
 Ow
-Ow
-qF
+Vc
 fW
 fW
 qF
@@ -35616,7 +35767,7 @@ JI
 lP
 ta
 Mm
-Mm
+it
 lP
 ZL
 ZL
@@ -35844,11 +35995,11 @@ Ap
 Ap
 Ap
 Ap
-kh
+Ap
 ex
 ex
 ex
-kh
+Ap
 Ap
 Ap
 Ap
@@ -35871,9 +36022,9 @@ LX
 LX
 LX
 LX
-ix
+LX
 hY
-ix
+LX
 LX
 LX
 LX
@@ -36683,15 +36834,15 @@ kK
 kK
 kK
 ru
-CQ
+Ht
 zP
-CQ
+vy
 UN
 kK
 kK
 kK
-lp
-sl
+SQ
+vb
 DT
 sl
 DD
@@ -36720,9 +36871,9 @@ sl
 IF
 mg
 zj
-io
+LZ
 zj
-io
+LZ
 zj
 io
 mg
@@ -36856,7 +37007,7 @@ ZL
 RX
 sX
 sX
-sX
+GQ
 sX
 sX
 Dd
@@ -36869,7 +37020,7 @@ RX
 RX
 RX
 RX
-RU
+RX
 sx
 QB
 Jh
@@ -36879,7 +37030,7 @@ Kd
 MK
 wO
 wO
-kh
+Ap
 qF
 FJ
 Ia
@@ -36894,8 +37045,8 @@ nt
 nt
 nt
 nt
-jJ
-Bk
+LX
+nm
 zg
 Hj
 IJ
@@ -36940,9 +37091,9 @@ kK
 kK
 kK
 ru
+SA
 CQ
-CQ
-CQ
+VZ
 UN
 kK
 kK
@@ -37136,7 +37287,7 @@ lq
 gQ
 wO
 wO
-ex
+XB
 qF
 FJ
 FJ
@@ -37163,8 +37314,8 @@ HW
 sJ
 dV
 dV
-ix
-sw
+LX
+Gh
 sw
 sw
 oP
@@ -37178,8 +37329,8 @@ Wq
 kE
 yO
 yO
-LZ
-mM
+SQ
+BD
 op
 ME
 ob
@@ -37197,9 +37348,9 @@ Ra
 Ra
 Ra
 MV
+hU
 CQ
-CQ
-CQ
+ZE
 MV
 Ra
 Ra
@@ -37372,7 +37523,7 @@ sX
 sX
 sX
 sX
-eN
+sX
 Ib
 GE
 FG
@@ -37398,7 +37549,7 @@ qF
 yS
 FJ
 na
-iN
+Nm
 hg
 HM
 HM
@@ -37650,7 +37801,7 @@ wO
 dv
 QB
 QB
-ex
+ve
 qF
 qF
 Ow
@@ -37677,7 +37828,7 @@ Er
 jV
 HW
 HW
-ix
+LX
 rM
 sw
 sw
@@ -37692,8 +37843,8 @@ kE
 mM
 HB
 yO
-LZ
-mM
+SQ
+BD
 op
 ME
 Dc
@@ -37711,9 +37862,9 @@ pm
 pm
 pm
 td
-CQ
+sp
 PO
-CQ
+nj
 pm
 pm
 pm
@@ -37897,7 +38048,7 @@ RX
 RX
 RX
 RX
-RU
+RX
 SL
 wO
 mO
@@ -37907,7 +38058,7 @@ aj
 Zw
 QB
 QB
-kh
+Ap
 Ow
 Ow
 Ow
@@ -37922,8 +38073,8 @@ nt
 nt
 nt
 nt
-jJ
-tX
+LX
+vz
 HW
 Ps
 Bk
@@ -37964,13 +38115,13 @@ Qv
 iD
 bM
 rg
-ve
+kK
 kK
 kK
 ru
+SA
 CQ
-CQ
-CQ
+VZ
 UN
 kK
 kK
@@ -38225,15 +38376,15 @@ kK
 kK
 kK
 ru
-CQ
+RU
 TX
-CQ
+cZ
 UN
 kK
 kK
 kK
-lp
-sl
+SQ
+vb
 DT
 sl
 DD
@@ -38269,7 +38420,7 @@ ab
 DS
 qB
 tN
-tN
+eN
 Yx
 mg
 uu
@@ -38928,11 +39079,11 @@ Ap
 Ap
 Ap
 Ap
-kh
+Ap
 ex
 ex
 ex
-kh
+Ap
 Ap
 Ap
 Ap
@@ -38955,9 +39106,9 @@ LX
 LX
 LX
 LX
-ix
+LX
 hY
-ix
+LX
 LX
 LX
 LX
@@ -39185,11 +39336,11 @@ nt
 qF
 qF
 Ow
-Ow
+PB
 qF
 qF
 qF
-qF
+kh
 qF
 fW
 qF
@@ -39212,9 +39363,9 @@ mA
 mA
 mA
 ho
-ef
+wu
 sf
-ef
+wu
 ho
 ZL
 ZL
@@ -39811,7 +39962,7 @@ VR
 sR
 qB
 tN
-tN
+eN
 tN
 mg
 ZL
@@ -45117,7 +45268,7 @@ mA
 mA
 mA
 ho
-ef
+jJ
 ef
 xs
 ho
@@ -45374,9 +45525,9 @@ cu
 cu
 cu
 rZ
-vb
+cu
 Af
-vb
+cu
 cu
 cu
 cu
@@ -54858,33 +55009,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -55115,33 +55266,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -55372,33 +55523,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -55629,33 +55780,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -55886,33 +56037,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -56143,33 +56294,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -56400,33 +56551,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -56657,33 +56808,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -56914,33 +57065,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -57171,33 +57322,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -57428,33 +57579,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -57685,14 +57836,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 Lc
 Lc
@@ -57704,14 +57855,14 @@ Lc
 Lc
 Lc
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -57942,14 +58093,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 kb
 sO
@@ -57961,14 +58112,14 @@ sO
 sO
 cN
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 xT
 xT
 xT
@@ -58199,14 +58350,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -58218,14 +58369,14 @@ Dz
 Dz
 rB
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 we
 Ri
@@ -58456,33 +58607,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 xu
 xu
-Zv
+Dz
 xu
 xu
-wu
+xu
 xu
 rB
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 DG
 Ri
@@ -58713,14 +58864,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 xu
@@ -58732,14 +58883,14 @@ xu
 xu
 rB
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 we
 Ri
@@ -58970,14 +59121,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -58985,7 +59136,7 @@ LM
 ro
 ro
 Dz
-Zv
+Dz
 Dz
 rB
 Lc
@@ -59227,14 +59378,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -59252,7 +59403,7 @@ CI
 CI
 CI
 CI
-vz
+CI
 CI
 Ri
 Ri
@@ -59484,14 +59635,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -59518,7 +59669,7 @@ Ri
 Ri
 Ri
 AI
-BD
+iP
 iP
 iP
 iP
@@ -59741,14 +59892,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -59764,7 +59915,7 @@ nq
 Lj
 Lj
 Lj
-Gh
+Lj
 Lj
 Lj
 Lj
@@ -59998,14 +60149,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -60017,14 +60168,14 @@ Dz
 Dz
 rB
 Lc
-XR
-XR
-XR
-XR
-XR
-XR
-XR
-XR
+Oy
+Oy
+Oy
+Oy
+Oy
+Oy
+Oy
+Oy
 pp
 Ri
 Ri
@@ -60034,7 +60185,7 @@ Ri
 dJ
 iP
 iP
-iP
+Ob
 iP
 iP
 xT
@@ -60255,33 +60406,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
 Dz
 Dz
-Zv
+Dz
 Dz
 Dz
 Dz
 Hg
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 we
 Ri
@@ -60512,33 +60663,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 xu
 xu
 xu
-Zv
 Dz
-Zv
-wu
+Dz
+Dz
+xu
 Hg
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 DG
 Ri
@@ -60769,14 +60920,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 tW
 Dz
@@ -60788,14 +60939,14 @@ Dz
 Dz
 rB
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 pp
 we
 Ri
@@ -61026,14 +61177,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 Xa
 Rd
@@ -61045,14 +61196,14 @@ Kc
 Rd
 VJ
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 xT
 xT
 xT
@@ -61283,14 +61434,14 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 Lc
 Lc
 Lc
@@ -61302,14 +61453,14 @@ Lc
 Lc
 Lc
 Lc
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -61540,33 +61691,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -61797,33 +61948,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -62054,33 +62205,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -62311,33 +62462,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -62568,33 +62719,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -62825,33 +62976,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -63082,33 +63233,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -63339,33 +63490,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -63596,33 +63747,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -63853,33 +64004,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL
@@ -64110,33 +64261,33 @@ ZL
 ZL
 ZL
 ZL
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
-Oy
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
+XR
 ZL
 ZL
 ZL

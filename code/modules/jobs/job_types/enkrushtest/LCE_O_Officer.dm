@@ -23,7 +23,7 @@
 /datum/outfit/job/command/lce_operations_o
 	name = "LCE Operations Officer"
 	jobtype = /datum/job/command/records
-	suit =  /obj/item/clothing/suit/armor/records
+	suit =  /obj/item/clothing/suit/armor/ego_gear/lob_dream/lce_opsofficer
 	ears = /obj/item/radio/headset/heads/records
 	implants = list(/obj/item/organ/cyberimp/eyes/hud/medical)
 	backpack_contents = list(

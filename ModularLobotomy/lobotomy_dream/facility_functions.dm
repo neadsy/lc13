@@ -17,7 +17,7 @@
 
 /obj/machinery/enkrush_func/examine(mob/user)
 	. = ..()
-	to_chat(user, span_notice("[fix_hint]"))
+	to_chat(user, span_red("[fix_hint]"))
 
 //Checks if a certain department was fixed. If it was, return FALSE, if not. Return TRUE.
 /proc/func_check(department)
@@ -31,7 +31,7 @@
 	repaired = TRUE
 	balloon_alert(user, "You fix the [src].")
 	SSlobotomy_corp.fixed_departments[department] = TRUE
-	priority_announce(fix_announcement, "Facility Announcement")
+	priority_announce("The [src] has been repaired, Systems related to it will begin to function shortly.", "Facility Announcement")
 
 /obj/machinery/enkrush_func/attackby(obj/item/P, mob/user, params)
 	switch(repair_state)
@@ -65,7 +65,7 @@
 			if(P.tool_behaviour == TOOL_SCREWDRIVER)
 				to_chat(user, span_notice("You start to reconnect the display..."))
 				if(P.use_tool(src, user, 20, volume=50))
-					fix_department()
+					fix_department(user, fix_announcement)
 
 /obj/machinery/enkrush_func/info
 	name = "Information Processing Console"

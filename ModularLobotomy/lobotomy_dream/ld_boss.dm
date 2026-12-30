@@ -89,9 +89,9 @@
 		spawn_turf = get_turf(src)
 
 	for(var/i in 1 to amount)
-		var/mob/living/simple_animal/hostile/Titania/Fairyswarm/fairy = new(spawn_turf)
-		fairy.faction = faction
-		RegisterMob(fairy)
+		var/mob/living/simple_animal/hostile/Titania/Fairy/f= new(spawn_turf)
+		f.faction = faction
+		RegisterMob(f)
 
 //Cleaning fairies
 /mob/living/simple_animal/hostile/Titania/death(gibbed)
@@ -213,7 +213,7 @@
 	mob_size = MOB_SIZE_TINY
 	del_on_death = TRUE
 
-/mob/living/simple_animal/hostile/Titania/Fairyswarm/Initialize()
+/mob/living/simple_animal/hostile/Titania/Fairy/Initialize()
 	. = ..()
 	pixel_x = rand(-16, 16)
 	pixel_y = rand(-16, 16)
@@ -227,8 +227,8 @@
 
 
 /mob/living/simple_animal/hostile/Titania/Corroded
-	name = "Wingbeat" 
-	desc = "an agent of the disciplinary team, lured to the golden bough. Now they serve the fairy queen Titania" 
+	name = "Wingbeat"
+	desc = "an agent of the disciplinary team, lured to the golden bough. Now they serve the fairy queen Titania"
 	icon = 'ModularLobotomy/_Lobotomyicons/tegumobs.dmi'
 	icon_state = "fairy_mass"
 	icon_living = "fairy_mass"

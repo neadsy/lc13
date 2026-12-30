@@ -54,7 +54,8 @@ GLOBAL_LIST_INIT(command_positions, list(
 	//Lobotomy Dream/Enkrush
 	"LCE Operations Officer",
 	"LCE Recovery Officer",
-	"LCE Agent Captain",
+	"LCE Recovery Captain",
+	"LCE Operations Captain",
 
 	//Fixer Office
 	"Office Director",

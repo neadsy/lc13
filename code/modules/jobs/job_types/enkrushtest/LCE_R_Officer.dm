@@ -40,7 +40,7 @@
 /datum/outfit/job/command/lce_recovery_o
 	name = "LCE Recovery Officer"
 	jobtype = /datum/job/command
-	suit =  /obj/item/clothing/suit/armor/extraction
+	suit =  /obj/item/clothing/suit/armor/ego_gear/lob_dream/lce_recofficer
 	ears = /obj/item/radio/headset/heads/extraction
 
 	backpack_contents = list(
